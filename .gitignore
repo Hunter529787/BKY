@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+*.log
+*.sqlite
+*.sqlite-journal
+data/
+*_out.txt
+test_output.txt
